@@ -1,0 +1,27 @@
+# Environment and secrets
+.env
+venv/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Generated index artifacts
+data/*
+!data/.gitkeep
+
+# Internal design notes (not for public repo)
+BITACORA.md
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Cursor
+.cursor/
